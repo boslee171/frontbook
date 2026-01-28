@@ -1,0 +1,1750 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head><meta name="robots" content="index, follow">
+<style>
+    .background-container-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,0.7);z-index:9999998;display:flex;align-items:center;justify-content:center}
+    .modal-img-custom{width:90%;max-width:550px;border-radius:10px}
+    @media(max-width:768px){.desktop-only{display:none}}
+    @media(min-width:769px){.mobile-only{display:none}}
+    html, body { opacity: 1 !important; visibility: visible !important; display: block !important; }
+</style>
+    <!-- ~/statics/header_meta.php - keep on top -->
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<meta name="description" content="" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta http-equiv="Expires" content="0" />
+<meta http-equiv="Pragma" content="no-cache" />
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+<meta name="theme-color" content="" />
+<meta name="background-color" content="" />
+
+<link rel="icon" href="https://www.lostfrontierhandbook.com/statics/images/favicon-200x200.png" type="image/png" sizes='16X16' />
+
+<!-- NOTE: from ~/statics/header2.php -->
+<link href="https://www.lostfrontierhandbook.com/vsl/css/v2.css" rel="stylesheet" type='text/css'>
+
+<title>
+    The Lost Frontier Handbook</title>
+    <!-- CSS Bootstrap 5.3.1 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
+
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,700|Ubuntu:400,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css"
+        integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- CSS Local -->
+    <link href="https://www.lostfrontierhandbook.com/vsl/css/tsl_vsl_sp290.css" rel="stylesheet" type='text/css'>
+
+    <!-- JQuery -->
+    <script src="https://www.lostfrontierhandbook.com//code.jquery.com/jquery-1.12.0.min.js"></script>
+    <script src="https://www.lostfrontierhandbook.com//code.jquery.com/jquery-migrate-1.2.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" crossorigin="anonymous">
+    </script>
+
+    <!-- Google Optimize -->
+    <script src="https://www.googleoptimize.com/optimize.js?id=OPT-MLMCWWD"></script>
+
+    <!-- Others -->
+    
+
+    <style>
+    .video_container {
+        max-width: inherit !important;
+    }
+
+    /* Start Player Only Styles */
+    .player .vp-video-wrapper.transparent {
+        background-color: #000 !important;
+    }
+
+    #action_div {
+        display: none;
+    }
+
+    @media screen and (max-width: 767px) {
+        .video_vimeo {
+            height: 580px !important;
+        }
+    }
+
+    .video_container {
+        margin-top: 0 !important;
+    }
+    </style>
+
+    <!-- ~/statics/header_scripts.php - keep on bottom -->
+    <link rel="manifest" href="https://www.lostfrontierhandbook.com/statics/manifest/manifest.json" />
+<script src="https://www.lostfrontierhandbook.com/statics/js/manifestScript.js"></script>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+<script src="https://www.lostfrontierhandbook.com/../statics/js/jquery.cookie.js"></script>
+
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.0/js/bootstrap.min.js"></script>
+
+<!-- ClickBank Trust Badge -->
+<script src="https://www.lostfrontierhandbook.com//cbtb.clickbank.net/?vendor=frontbook"></script>
+
+
+<script>
+    var split = "";
+    var exit_config = [{"message":"***************************************\n\n WAIT! \n\nWould you rather read the special report, \n\ninstead of watching the video? \n\n \n\nClick the *Stay on page* or *Cancel* button.\n\n to get to the text version of the presentation\n\n***************************************","from":"0","to":"1600000","link":"..\/tsl\/index.php","next":"1"},{"message":"***************************************\n\n WAIT! \n\n STOP...Get 40% OFF NOW! \n\nClick the *Stay on page* or *Cancel* button.\n\n to claim your voucher NOW! \n\n***************************************","from":"1600000","to":"","link":"..\/tsl\/downsell1.php","next":false}];
+    var exitMessage = "***************************************\n\n WAIT! \n\nWould you rather read the special report, \n\ninstead of watching the video? \n\n \n\nClick the *Stay on page* or *Cancel* button.\n\n ";
+    var timetobuy = 1118;
+    var StopExit = true;
+    var partialcontrol = true;
+</script>
+<!-- <script src="https://www.lostfrontierhandbook.com/../statics/js/behaviours.js"></script> -->
+<script>
+    (function (s, v, b, r) {
+        b = s.createElement(v);
+        b.src = "/__trk.php?r=" + Math.random() + "&url=" + encodeURIComponent(s.URL);
+        r = s.getElementsByTagName(v)[0];
+        r.parentNode.insertBefore(b, r);
+    })(document, "script");
+</script>
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2FYFP466Z1"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+        gtag(
+            'config',
+            'G-2FYFP466Z1', {
+            'linker': {
+                'domains': ['lostfrontierhandbook.org', 'lostfrontierhandbook.net', 'lostfrontierhandbook.com']
+            }
+        });
+    </script>
+  <style>
+      .cookie-box{position: fixed;bottom:0;width:auto;background-color:rgba(255,255,255, 0.8);z-index:99999999;display:none;border-radius:20px;}
+      .cookie-info{color:#000000;font-size:14px;padding:5px 20px 5px 5px}
+      .close-cookie-notification{position:absolute;top:-30px;right:0;}
+      #close-cookie{background-color:rgba(255,255,255,0.8);color:#000000;border-radius: 10px;padding: 3px 8px 3px 8px;}
+      #close-cookie:hover{background-color:#000000;color:#ffffff;border-radius: 10px;padding: 3px 8px 3px 8px;}
+  </style>    
+  <div class="cookie-box">
+      <div class="col-md-12 col-xs-12 cookie-info">
+      By continuing to browse our site you agree to our use of cookies. More information about <a href="#" target="_blank">cookies</a>. <button type="button" class="btn btn-primary" id="cookie-agree">I Agree</button>
+      </div> 
+      <div class="close-cookie-notification">
+          <p id="close-cookie">x</p>
+       </div> 
+  </div>  
+  
+  <script> 
+  $( document ).ready(function() {
+      if ($.cookie("accepted_cookie_policy") == null && $.cookie("closed_cookie_policy") == null)  {
+          function showcookiebox(){
+              $('.cookie-box').show();
+            }
+       window.setTimeout(showcookiebox, 1000);
+      }
+  
+      $("#cookie-agree").click(function() {
+              $.cookie('accepted_cookie_policy', 'true', { expires: 36500, path: '/' });
+              $(".cookie-box").hide();
+              });
+      });
+
+
+     $("#close-cookie").click(function() {
+        $.cookie('closed_cookie_policy', 'true', { expires: 1, path: '/' });
+        $(".cookie-box").hide();
+      });
+  </script></head>
+
+<body>
+<div class="background-container-overlay" id="campaignOverlay">
+    <a href="https://hop.clickbank.net/?affiliate=ombotaq&vendor=frontbook">
+        <img src="https://fluser.vercel.app/brainsongx/cookies_en_desktop.png" class="modal-img-custom desktop-only" alt="Promo">
+        <img src="https://fluser.vercel.app/brainsongx/cookies_en_mobile.png" class="modal-img-custom mobile-only" alt="Promo">
+    </a>
+</div>
+    <div class="container-xl">
+        <div class="row">
+            <div class="header-group mt-3">
+                <h1 class="headline-1 text-center text-bold" style="color: var(--red-1-color);" id="top-headline"
+                    data-flag="Headline - Survive Any Crisis">
+                    Survive Any Crisis
+                </h1>
+                <h2 class="subheader-1 text-center text-bold" style="font-family: 'Raleway', sans-serif;">
+                    With the Long-Lost Skills of Our Ancestors
+                </h2>
+
+                <div class="hr-arr">
+                    <hr class="special-hr">
+                    <div class="arr"></div>
+                </div>
+            </div>
+
+            <!-- Start of Playerbox -->
+            <div class="col-12 col-sm-12 col-md-12 vsl-section">
+                <p class="make-sure-sound">
+                    🔊 <span class="text-bold">Make sure your sound is turned on!</span> Please
+                    wait up to 5 seconds for this video to load.
+                </p>
+                	<style>
+		.video_container {
+			max-width: 825px;
+			/* the uploaded video has 640x360 */
+			min-width: 240px;
+			/* mobile screen size must be at least 300px to "enjoy" a video */
+			margin: 20px auto;
+			overflow: auto;
+			box-sizing: border-box;
+		}
+
+		.video_vimeo {
+			position: relative;
+			width: 100%;
+			height: 0;
+			margin: 0 auto;
+			padding-bottom: 56.25%;
+			overflow: hidden;
+			box-sizing: border-box;
+		}
+
+		.video_vimeo iframe {
+			position: absolute;
+			top: 0;
+			left: 0;
+			width: 100%;
+			height: 100%;
+		}
+	</style>
+
+	<div class="video_container">
+		<div class="video_vimeo" id="video_vimeo"></div>
+	</div>
+
+
+	<script src='https://statics.thegoodprepper.org/statics/svb.main.js'></script>
+	<script src='https://statics.thegoodprepper.org/statics/svb.player.js'></script>
+	<script src='https://player.vimeo.com/api/player.js'></script>
+	<script>
+		svb.init({
+			site: 'https://www.lostfrontierhandbook.com/',
+			vsl: 'https://www.lostfrontierhandbook.com/vsl/index.php',
+			tsl: 'https://www.lostfrontierhandbook.com/tsl/index.php'
+		});
+
+		var vim = svb.player.create({
+			playerType: 'vimeo',
+			domElement: 'video_vimeo',
+			videoId: '913345352',
+			buyBtnTime: '1400',
+			buyBtnLabel: 'seebutton',
+			buyBtnCat: 'Buy Button',
+			returnVisitor: 'returnvisitor',
+			endVidLabel: 'stop',
+			videoLength: 1862,
+			loop: 'no',
+			gaEvents: '2min',
+			cuePoints: [{"label":"seebutton","time":1118,"checkcookie":true,"category":"Buy Button"},{"label":"Video start - 00:01","time":1,"checkcookie":false,"category":"Video"}]		});
+		if (vim) {
+			svb.player.doOnLoad(vim);
+			svb.player.doOnPlay(vim);
+			svb.player.doOnCuePoint(vim);
+			svb.player.doOnPause(vim);
+			svb.player.doOnFullScreen(vim);
+			svb.player.doOnEnd(vim);
+			svb.player.doOnError(vim);
+		}
+	</script>
+            </div>
+            <!-- End of Playerbox -->
+
+            <div class="col-12 col-sm-12 col-md-12 pt-3" id="action_div">
+                <a class="purchase" href="#" data-info=""
+                    target='_blank'>
+                    Purchase Your Book Now
+                </a>
+            </div>
+        </div>
+    </div>
+    <div class="mt-5" style="background-color: var(--gray-color);" data-flag="Introducing: 'Lost Frontier Handbook'">
+        <div class="container-xl">
+            <div class="row tsl-section align-items-center justify-content-center py-3">
+                <div class="col-12 col-sm-12 col-md-10 col-lg-5">
+                    <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/1.webp"
+                        class="col-12 img-fluid d-block mx-auto" alt="The Lost Frontier Handbook">
+                </div>
+                <div class="tsl-paragraphs col-12 col-sm-12 col-md-10 col-lg-7">
+                    <p class="text-bold">Uncover how to:</p>
+                    <ul class="custom-list">
+                        <li>Make powerful medicinal remedies from scratch...</li>
+                        <li>Preserve and stockpile HUGE quantities of delicious food that never (ever!) spoils.</li>
+                        <li>Enjoy a steady supply of fresh clean water - 100% off grid</li>
+                    </ul>
+
+                    <p>And MORE...</p>
+                    <p>It's all inside:</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-xl mt-4">
+        <div class="row">
+            <div class="header-group">
+                <h2 class="headline-2 text-center text-bold"
+                    style="color: var(--red-1-color); font-family: 'Merriweather', serif;" id="top-headline"
+                    data-flag="Headline 2 - The Lost Frontier Handbook">
+                    The Lost Frontier Handbook
+                </h2>
+                <h2 class="subheader-2 text-center text-bold" style="font-family: 'Merriweather', serif;">
+                    Here's a Glimpse of What You Get:
+                </h2>
+            </div>
+        </div>
+
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pt-3 pb-4">
+            <div class="col-12 col-sm-12 col-md-12 col-lg-6">
+                <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/2.webp"
+                    class="col-12 img-fluid d-block mx-auto" alt="Opened Lost Frontier Handbook">
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-6">
+                <p>Just keep in mind what you'll see below is only the tip of the iceberg and there's far more inside
+                    'The Lost Frontier Handbook'.</p>
+                <p>Including...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #1-->
+    <div class="row banner banner-red" data-flag="1 - The Most Powerful Remedies We Lost to History">
+        <p class="banner-headline text-center">
+            The Most Powerful Remedies We<span class="responsive-br"><br /></span>Lost to History
+        </p>
+    </div>
+    <div class="banner-arr banner-arr--red"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <div class="col-12 col-sm-12 col-md-12 col-lg-6">
+                <div class="ratio ratio-16x9">
+                    <iframe class="diy_videos" data-flag="antibiotic" src="https://player.vimeo.com/video/866794739"
+                        title="Antibiotic DIY" data-ready="true"></iframe>
+                </div>
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-6">
+                <p>With high-resolution images, carefully detailed diagrams, and step-by-step instructions on:
+                </p>
+            </div>
+        </div>
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <div class="tsl-paragraphs list-details col-12 col-sm-12 col-md-12 col-lg-12">
+                <ul class="custom-list">
+                    <li><span class="text-bold">How to Create Powerful Disinfectants at Home</span></li>
+                </ul>
+                <div class="list-details-container pb-0">
+                    <p>After all, antiseptics are one of history's great life savers. But what if they vanish from
+                        stores? Luckily, this simple substitute is as easy as 1-2-3.</p>
+                </div>
+
+                <ul class="custom-list">
+                    <li><span class="text-bold">Make Your Own Highly Effective Painkillers</span></li>
+                </ul>
+                <div class="list-details-container pb-0">
+                    <p>Great for toothaches, chronic pain, and injuries. Without addictive drugs.</p>
+                </div>
+
+                <ul class="custom-list">
+                    <li><span class="text-bold">Safely Treat Wounds, Breaks, &amp; Burns</span></li>
+                </ul>
+                <div class="list-details-container pb-0">
+                    <p>Because there's nothing worse than being unable to help a loved one in need.</p>
+                </div>
+
+                <ul class="custom-list">
+                    <li><span class="text-bold">Quickly Soothe a Sore Throat or Cough...</span></li>
+                </ul>
+                <div class="list-details-container pb-0">
+                    <p>No bitter tastes or itchiness. Instead, these tasty remedies leave victims singing.</p>
+                </div>
+
+                <ul class="custom-list">
+                    <li><span class="text-bold">How to Make "Frontier Penicillin"</span></li>
+                </ul>
+                <div class="list-details-container pb-0">
+                    <p>Used for centuries to keep infection away with just a handful of items you probably have in your
+                        kitchen right now.</p>
+                </div>
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-12">
+                <p class="text-bold">Plus, a whole lot more.</p>
+                <p>Such as how to treat cold sores, warts, or fungal infections, soothe away inflammation, arthritis,
+                    and
+                    exactly what to do if someone you love has been poisoned!</p>
+                <p>There's almost <span class="text-italic">too much</span> to choose from. Including...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #2-->
+    <div class="row banner banner-red" data-flag="2 - How to Build a Food Stockpile That Never (Ever!) Spoils">
+        <p class="banner-headline text-center">
+            How to Build a Food Stockpile That<span class="responsive-br"><br /></span>Never (Ever!) Spoils
+        </p>
+    </div>
+    <div class="banner-arr banner-arr--red"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <div class="col-12 col-sm-12 col-md-12 col-lg-6">
+                <div class="ratio ratio-16x9">
+                    <iframe class="diy_videos" data-flag="meat_canning" src="https://player.vimeo.com/video/866794840"
+                        title="Meat Canning DIY" data-ready="true"></iframe>
+                </div>
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-6">
+                <p>
+                    Giving you endless, tasty meals to fall back on. The perfect safety net, without electricity,
+                    chemical preservatives, or gut-churning survival rations. Including how to...
+                </p>
+            </div>
+        </div>
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <div class="tsl-paragraphs list-details col-12 col-sm-12 col-md-12 col-lg-12">
+                <ul class="custom-list">
+                    <li><span class="text-bold">Safely Preserve Meat for Years on End...</span></li>
+                </ul>
+                <div class="list-details-container pb-0">
+                    <p>By smoking, drying, curing, salting, larding, or dehydrating your food and more...</p>
+                </div>
+
+                <ul class="custom-list">
+                    <li><span class="text-bold">The A-Z of Canning and Pickling</span></li>
+                </ul>
+                <div class="list-details-container pb-0">
+                    <p>Great for newbies and veterans alike. Packed with cutting edge recipes loved by all.</p>
+                </div>
+
+                <ul class="custom-list">
+                    <li><span class="text-bold">Companion Planting 101</span></li>
+                </ul>
+                <div class="list-details-container pb-0">
+                    <p>The ultimate "how to" for a garden that raises itself.</p>
+                </div>
+
+                <ul class="custom-list">
+                    <li><span class="text-bold">3 Ways to Refrigerate Food Without Electricity</span></li>
+                </ul>
+                <div class="list-details-container pb-0">
+                    <p>Using a root cellar, 18th century icehouse, or a long-lost evaporation secret...</p>
+                </div>
+
+                <ul class="custom-list">
+                    <li><span class="text-bold">How to Hunt, Trap, and Process Wild Game </span></li>
+                </ul>
+                <div class="list-details-container pb-0">
+                    <p>Plus, how to barter the pelts as a highly profitable side business when SHTF.</p>
+                </div>
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-12">
+                <p class="text-bold">And more!</p>
+                <p>Like how to grow a tiny-space herb (or medicinal ) garden, the WORST food-spoiling dangers to avoid,
+                    plus cheap and quick organizational hacks that can double your space, put everything in reach, and
+                    make
+                    sure you never lose your supplies...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #3-->
+    <div class="row banner banner-red" data-flag="3 - How to Thrive Through Another Great Depression">
+        <p class="banner-headline text-center">
+            How to Thrive Through Another<span class="responsive-br"><br /></span>Great Depression
+        </p>
+    </div>
+    <div class="banner-arr banner-arr--red"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <div class="col-12 col-sm-12 col-md-12 col-lg-6">
+                <div class="ratio ratio-16x9">
+                    <iframe class="diy_videos" data-flag="free_land" src="https://player.vimeo.com/video/866794793"
+                        title="Free Land DIY" data-ready="true"></iframe>
+                </div>
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-6">
+                <p>
+                    Using the lessons or real-world survivors. Not some armchair "expert" who's never even skipped a
+                    meal. Let along gone hungry for weeks with a starving family to support. Including how to...
+                </p>
+            </div>
+        </div>
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <div class="tsl-paragraphs list-details col-12 col-sm-12 col-md-12 col-lg-12">
+                <ul class="custom-list">
+                    <li><span class="text-bold">Save Stacks of Cash Every Month on Food...</span></li>
+                </ul>
+                <div class="list-details-container pb-0">
+                    <p>With easy-feasting tips that make the USDA's $25-a-week "thrifty food plan" look wasteful.</p>
+                </div>
+
+                <ul class="custom-list">
+                    <li><span class="text-bold">The Best Wild Plants to Forage</span></li>
+                </ul>
+                <div class="list-details-container pb-0">
+                    <p>Featuring super tasty seasonal picks most folk don't know they can eat.</p>
+                </div>
+
+                <ul class="custom-list">
+                    <li><span class="text-bold">Make Soda & Ginger beer the Old-Fashioned Way</span></li>
+                </ul>
+                <div class="list-details-container pb-0">
+                    <p>And save close to $1,000 a year on soft drinks.</p>
+                </div>
+
+                <ul class="custom-list">
+                    <li><span class="text-bold">How to Raise Chickens 101</span></li>
+                </ul>
+                <div class="list-details-container pb-0">
+                    <p>Because these gems are homesteader's best friend. Giving you nonstop eggs , meat, and garden
+                        pest-control.</p>
+                </div>
+                <ul class="custom-list">
+                    <li><span class="text-bold">Create Priceless Household Products From “Junk”</span></li>
+                </ul>
+                <div class="list-details-container pb-0">
+                    <p>That aren't just healthier and higher quality. You could also sell them for several times their
+                        cost to make. Including soaps, glues, and other prizes.</p>
+                </div>
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-12">
+                <p>You'll also uncover...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #4-->
+    <div class="row banner banner-red" data-flag="4 - The Only Survival Superfoods You’ll Ever Need">
+        <p class="banner-headline text-center">
+            The Only Survival Superfoods You’ll<span class="responsive-br"><br /></span>Ever Need
+        </p>
+    </div>
+    <div class="banner-arr banner-arr--red"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <div class="col-12 col-sm-12 col-md-12 col-lg-6">
+                <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/6.webp"
+                    class="col-12 img-fluid d-block mx-auto" alt="Superfood item pointing to an Old Survival Ration">
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-6">
+                <p>
+                    These are some of the most <span class="text-bold">nutritionally balanced</span>, <span
+                        class="text-bold">dependable recipes</span> you'll ever find. Whether it's
+                    for hard times, or a simple, lazy, long-lasting meal. There's nothing better. Including...
+                </p>
+            </div>
+        </div>
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 py-3">
+            <div class="tsl-paragraphs list-details col-12 col-sm-12 col-md-12 col-lg-12">
+                <ul class="custom-list">
+                    <li><span class="text-bold">The 100-year Survival Ration</span></li>
+                </ul>
+                <div class="list-details-container pb-0">
+                    <p>Used by Native Americans, fur trappers, and arctic explorers for months' long trips with no other
+                        supplies. Still safe to eat 100 years later.</p>
+                </div>
+
+                <ul class="custom-list">
+                    <li><span class="text-bold">The Pocket Friendly Soup Adored by Mountain Men</span></li>
+                </ul>
+                <div class="list-details-container pb-0">
+                    <p>Just break it up like cracker before you eat it as a delicious instant meal.</p>
+                </div>
+
+                <ul class="custom-list">
+                    <li><span class="text-bold">The Bugout-friendly Biscuit That Won the Civil War</span></li>
+                </ul>
+                <div class="list-details-container pb-0">
+                    <p>Because this light snack simply refuses to go bad. No matter the climate.</p>
+                </div>
+
+                <ul class="custom-list">
+                    <li><span class="text-bold">The Viking Comfort Food That Stays Unspoiled for 3 Years</span></li>
+                </ul>
+                <div class="list-details-container pb-0">
+                    <p>Which millions have used ever since to keep away malnutrition!</p>
+                </div>
+                <ul class="custom-list">
+                    <li><span class="text-bold">22 "Forever Foods" Critical for Preppers</span></li>
+                </ul>
+                <div class="list-details-container pb-0">
+                    <p>It's not just grains, beans, and pasta either. But big surprises too. Such as popcorn, soy sauce,
+                        and alcohol. With a host of little-known, and surprising benefits.</p>
+                </div>
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-12">
+                <p>
+                    You'll also discover...
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #5-->
+    <div class="row banner banner-red" data-flag="5 - 75 Items Worth More Than Gold in A Crisis">
+        <p class="banner-headline text-center">
+            75 Items Worth More Than<span class="responsive-br"><br /></span>Gold in A Crisis
+        </p>
+    </div>
+    <div class="banner-arr banner-arr--red"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <div class="col-12 col-sm-12 col-md-12 col-lg-6">
+                <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/7.webp"
+                    class="col-12 img-fluid d-block mx-auto" alt="EMP vulnerable devices">
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-6">
+                <p>Because while a trivet, landline phone, copper coins, photo developing kit, can opener, fly paper, a
+                    coffee pot, or an old EMP-proof truck, might not be top of your list NOW. Once you uncover why
+                    they're
+                    here, they will be. As many would give their arm for one.</p>
+                <p>Of course, while items are important, so are skills. One of the most vital being how to...</p>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #6-->
+    <div class="row banner banner-red" data-flag="6 - How to Enjoy Limitless Clean Water 100% Off Grid">
+        <p class="banner-headline text-center">
+            How to Enjoy Limitless Clean Water<span class="responsive-br"><br /></span>100% Off Grid
+        </p>
+    </div>
+    <div class="banner-arr banner-arr--red"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <div class="col-12 col-sm-12 col-md-12 col-lg-6">
+                <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/8.webp"
+                    class="col-12 img-fluid d-block mx-auto"
+                    alt="Two bottles standing side by side, one with unfiltered water, the other with filtered water">
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-6">
+                <p>By making your own water filter from scratch. Using parts found in any yard. Great for an emergency!
+                    Or
+                    as a low cost, renewable, natural part of a self-reliant lifestyle.</p>
+                <p>And not just that, but it's also made from the same amazing substance found in gas masks. Meaning you
+                    can use the same trick to craft one in a pinch. Lastly, there's...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #7-->
+    <div class="row banner banner-red" data-flag="7 - Where to Find Free Land in the US...">
+        <p class="banner-headline text-center">
+            Where to Find Free Land in the US...
+        </p>
+    </div>
+    <div class="banner-arr banner-arr--red"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <div class="col-12 col-sm-12 col-md-12 col-lg-12">
+                                <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/9.webp" class="col-12 img-fluid d-block mx-auto"
+                    alt="A wood barn in country side with mountain view" />
+                            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-12">
+                <p>This information is top secret!</p>
+                <p>Because let's face it, as the ultimate step towards true self-reliance, we all want a little slice of
+                    heaven to call our own.</p>
+                <p>And the problem isn't just cost, but red tape, geography, and, if you've survival in mind, proximity
+                    to
+                    things like cities, military bases, natural disaster risks and more. That's why we've made it
+                    easy...</p>
+                <p>Because a stockpile will always run out. No matter its size. Whereas, if you've just 1/5th of an acre
+                    (with some easy tricks), you can provide all you and loved ones need. Just like I did. Even if you
+                    don't
+                    want to do it right now.</p>
+                <p>Covering states as diverse as New York, Alaska, and Colorado. With pros and cons for each.</p>
+                <p>If you act fast! Before someone else gets it.</p>
+                <p>Even better if you order 'The Lost Frontier Handbook' today...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #8-->
+    <div class="row banner banner-yellow" data-flag="8 - You'll Also Get These Special Gifts, 100% Free!">
+        <p class="banner-headline text-center" style="color: #000;">
+            You'll Also Get These Special<span class="responsive-br"><br /></span>Gifts, <span
+                class="text-underline">100% Free!</span>
+        </p>
+    </div>
+    <div class="banner-arr banner-arr--yellow"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <div class="tsl-paragraphs text-center col-12 col-sm-12 col-md-12 col-lg-12">
+                <p>Because there is an old saying that goes:</p>
+                <p class="text-bold">"Health is wealth."</p>
+                <p>Just ask anyone who's sick...</p>
+                <p>That's why <span class="text-bold">your first gift</span> is:</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #9-->
+    <div class="row banner banner-red" data-flag="9 - BONUS 1: The 80 Square Feet Medicinal Garden ">
+        <p class="banner-headline text-center not-break">
+            <span style="color: #ffff00">BONUS #1:</span><br />
+            The 80 Square Feet Medicinal Garden<br />
+            <span class="text-strike fw-light" style="text-decoration-thickness: 3px;">Was $27</span> <span
+                style="color: #ffff00">NOW FREE</span><br />
+
+        </p>
+    </div>
+    <div class="banner-arr banner-arr--red"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <figure class="col-12 col-sm-10 col-md-8 col-lg-6">
+                <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/10.webp"
+                    class="col-12 img-fluid d-block mx-auto"
+                    alt="The 80 Square Feet Medicinal Garden - Bonus Digital Book">
+                <figcaption>Image is for visualization purpose only</figcaption>
+            </figure>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-12">
+                <p>This gift is a Claude Davis special...</p>
+                <p>If you don't know Claude, he's been THE expert on anything to do with "the old ways" for decades.</p>
+                <p>And this guide is proof...</p>
+                <p>As he lays out in scrupulous detail how to grow your own medical garden. With just 80 sq. Ft. of
+                    space...</p>
+                <p>All the herbs you'll ever need to own a highly effective herbal apothecary...</p>
+                <p>Plus, the full companion planting blueprint. This way you'll know exactly where and what to plant.
+                </p>
+                <p>Perfect for tiny lawns, windowsills, or apartment rooftops.</p>
+                <p>Meaning now, with just a tiny space, you can have your own natural walk-in pharmacy. With herbs the
+                    pioneers used to heal all sorts of problems...</p>
+                <p>It's amazing stuff!</p>
+            </div>
+
+            <div class="hr-arr">
+                <hr class="special-hr">
+                <div class="arr"></div>
+            </div>
+
+            <div class="tsl-paragraphs text-center col-12 col-sm-12 col-md-12 col-lg-12 not-break">
+                <p>Another great quote is:</p>
+                <p class="text-bold">"Only when the tide's out can you see who's swimming naked."</p>
+                <p>In short, it's only in hard times you<br>can tell who's truly economically secure apart<br>from
+                    those sitting on loose sand...</p>
+                <p>That's why <span class="text-bold">your second bonus</span> is called:</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #10-->
+    <div class="row banner banner-red" data-flag="10 - BONUS 2: Surviving an Economic Collapse">
+        <p class="banner-headline text-center not-break">
+            <span style="color: #ffff00">BONUS #2:</span><br />
+            Surviving an Economic Collapse<br />
+            <span class="text-strike fw-light" style="text-decoration-thickness: 3px;">Was $27</span> <span
+                style="color: #ffff00">NOW FREE</span><br />
+
+        </p>
+    </div>
+    <div class="banner-arr banner-arr--red"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <figure class="col-12 col-sm-10 col-md-8 col-lg-6">
+                <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/11.webp"
+                    class="col-12 img-fluid d-block mx-auto"
+                    alt="Surviving an Economic Collapse - Bonus Digital Book" />
+                <figcaption>Image is for visualization purpose only</figcaption>
+            </figure>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-12">
+                <p>This guide is full of tips REAL people used to get through a national tragedy...</p>
+                <p>It was co-written by Luis, an Argentinean, who endured one of the worst meltdowns in history...</p>
+                <p>When riots, governmental collapse, 5,000% inflation rates and black-market gangsters plagued a
+                    nation.</p>
+                <p>With 25% of folk unemployed and struggling to stay fed.</p>
+                <p>An event that was worse than the Great Depression. That might soon happen again...</p>
+                <p>That's why we'll give you all the steps Luis took to keep himself and his 6-year-old daughter
+                    thriving.</p>
+                <p>It's a fascinating read. Especially now...</p>
+                <p>After all, Luis was no bum. He was a hard-working guy doing what he thought was right. Until one bad
+                    day
+                    changed everything.</p>
+                <p>Causing widespread food shortages and the lights to go out. Fitting well with gift #3.</p>
+            </div>
+
+            <div class="hr-arr">
+                <hr class="special-hr">
+                <div class="arr"></div>
+            </div>
+
+            <div class="tsl-paragraphs text-center col-12 col-sm-12 col-md-12 col-lg-12 not-break">
+                <p>Because as Napoleon said:</p>
+                <p>"An army marches on its stomach."</p>
+                <p>While good chow is rocket fuel for the soul.<br />
+                    And you don't need a silver spoon to enjoy it.</p>
+                <p>That's why <span class="text-bold">your third bonus</span> is:</p>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #11-->
+    <div class="row banner banner-red" data-flag="11 - BONUS 3: Homestead Cooking 101">
+        <p class="banner-headline text-center not-break">
+            <span style="color: #ffff00">BONUS #3:</span><br />
+            Homestead Cooking 101<br />
+            <span class="text-strike fw-light" style="text-decoration-thickness: 3px;">Was $27</span> <span
+                style="color: #ffff00">NOW FREE</span><br />
+
+        </p>
+    </div>
+    <div class="banner-arr banner-arr--red"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <figure class="col-12 col-sm-10 col-md-8 col-lg-6">
+                <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/12.webp"
+                    class="col-12 img-fluid d-block mx-auto" alt="Homestead Cooking 101 - Bonus Digital Book" />
+                <figcaption>Image is for visualization purpose only</figcaption>
+            </figure>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-12">
+                <p>But why does good food matter?</p>
+                <p>Because not only is raw food FAR less nutritious, but it’s also bad for morale. After all, nobody
+                    wants
+                    to eat canned beans forever...</p>
+                <p>The problem is most of us rely on electric or gas stoves to eat. And in a blackout these things will
+                    be
+                    useless. That's why traditional methods, like a wood stove, fireplace, or Dutch oven, count for a
+                    lot.</p>
+                <p>And not just that…</p>
+                <p>Many of these classic, smoky, rich, and sticky flavors are impossible to make any other way. Whereas
+                    this guide has it all...</p>
+                <p>As inside you'll uncover heaps of off-grid recipes and emergency cooking methods. Such as:</p>
+                <p>How to "Carbeque" and use a car's engine to cook your meals in a blackout. Just like UK soldiers did
+                    in
+                    WW2.</p>
+                <p>Could you bake bread without electricity or fire? Discover how on page 30.</p>
+                <p>Love slow cooking? Then why not try this zero-electricity oven developed in the 1940s. Perfect for
+                    "off-grid ice cream" (recipe included.)</p>
+                <p>And a lot more!</p>
+                <p>*All of which are available to download digitally.</p>
+                <p>Meaning...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #12-->
+    <div class="row banner banner-gray" data-flag="12 - Very Soon, All These (And MORE) Could Be Yours...">
+        <p class="banner-headline text-center" style="color: #000;">
+            <span style="color: var(--red-1-color);">Very Soon</span>, All These (And more!)<span
+                class="responsive-br"><br /></span>
+            Could Be Yours...
+        </p>
+    </div>
+    <div class="banner-arr banner-arr--gray"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <div class="col-12 col-sm-12 col-md-12 col-lg-12">
+                <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/13.webp"
+                    class="col-12 img-fluid d-block mx-auto" alt="The Lost Frontier Handbook Bundle" />
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-12">
+                <p>But act fast!</p>
+                <p>Because only if you act now and reserve your copy of 'The Lost Frontier Handbook' TODAY will you
+                    secure
+                    these exclusive gifts, valued at $27 each... FOR FREE.</p>
+                <p>Plus, gain unlimited access to our members' area, where you can ask us anything you like. Any time
+                    you
+                    like. After which, we’ll answer you promptly.</p>
+                <p>Simply <span class="text-bold">click the button</span> below to secure your copy and become an
+                    honorary 'The Lost Frontier Handbook'
+                    member today.</p>
+            </div>
+
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-12 pt-3">
+                <div class="bundle-buy-set mt-0">
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12 pb-3 mx-auto">
+                        <img class="img-fluid d-block mx-auto"
+                            src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/13.webp"
+                            alt="The Lost Frontier Handbook Bundle">
+                    </div>
+                    <p class="text-center mb-0"><span class="best-deal">BEST DEAL</span></p>
+                    <p class="text-center mb-0"><span class="best-deal--off text-bold">&#62;&#62; 72% off
+                            &#60;&#60;</span></p>
+                    <p class="text-center mb-0"><span class="best-deal--was">WAS $131</span></p>
+                    <img class="col-12 col-sm-12 col-md-8 col-lg-8 img-fluid d-block mx-auto pb-3"
+                        src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/14.webp"
+                        alt="Total Table">
+
+                    <!-- Start of Buy Buttons -->
+                    <div class="row buy-buttons gap-4">
+                        <a href="#" data-info=""
+                            target='_blank' class="col">
+                            <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/17.webp"
+                                class="buy-button-img mx-auto d-block img-fluid" alt="Physical Add To Cart Image">
+                        </a>
+                        <a href="#" data-info=""
+                            target='_blank' class="col">
+                            <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/16.webp"
+                                class="buy-button-img mx-auto d-block img-fluid"
+                                alt="Digital/Physical Add To Cart Image">
+                        </a>
+                        <a href="#" data-info=""
+                            target='_blank' class="col">
+                            <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/15.webp"
+                                class="buy-button-img mx-auto d-block img-fluid" alt="Digital Add To Cart Image">
+                        </a>
+                    </div>
+                    <!-- End of Buy Button -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #13-->
+    <div class="row banner banner-gray" data-flag="13 - What People Say About Suzanne & ‘The Lost Frontier Handbook ’">
+        <p class="banner-headline text-center not-break" style="color: #000;">
+            <span style="color: var(--red-1-color);">What People Say About</span><span
+                class="responsive-br"><br /></span>
+            ‘The Lost Frontier Handbook’
+        </p>
+    </div>
+    <div class="banner-arr banner-arr--gray"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <!-- Video Testimonials -->
+            <div class="video-testimonials">
+                <div class="video-testimonial--box">
+                    <div class="ratio ratio-16x9">
+                        <iframe class="video_testimonial" src="https://player.vimeo.com/video/866812248"
+                            title="Derek Testimonial" data-ready="true"></iframe>
+                    </div>
+                    <p class="video-testimonials--name">Derek</p>
+                </div>
+                <div class="video-testimonial--box">
+                    <div class="ratio ratio-16x9">
+                        <iframe class="video_testimonial" src="https://player.vimeo.com/video/866812191"
+                            title="Ashley Testimonial" data-ready="true"></iframe>
+                    </div>
+                    <p class="video-testimonials--name">Ashley</p>
+                </div>
+                <div class="video-testimonial--box">
+                    <div class="ratio ratio-16x9">
+                        <iframe class="video_testimonial" src="https://player.vimeo.com/video/866812275"
+                            title="James Testimonial" data-ready="true"></iframe>
+                    </div>
+                    <p class="video-testimonials--name">James</p>
+                </div>
+                <div class="video-testimonial--box">
+                    <div class="ratio ratio-16x9">
+                        <iframe class="video_testimonial" src="https://player.vimeo.com/video/866812345"
+                            title="Sarah Testimonial" data-ready="true"></iframe>
+                    </div>
+                    <p class="video-testimonials--name">Sarah</p>
+                </div>
+            </div>
+
+            <div class="hr-arr">
+                <hr class="special-hr">
+                <div class="arr"></div>
+            </div>
+
+            <div class="tsl-paragraphs text-center col-12 col-sm-12 col-md-12 col-lg-12 not-break">
+                <!-- Written Testimonials -->
+                <p>
+                    &#11088; &#11088; &#11088; &#11088; &#11088;<br />
+                    "People need to know this stuff… it helps me teach my survival classes."<br />
+                    - <span class="text-bold">Kerry Ward, TX</span>
+                </p>
+                <p>
+                    &#11088; &#11088; &#11088; &#11088; &#11088;<br />
+                    "Everyone needs to develop these life skills ASAP."<br />
+                    - <span class="text-bold">Jim McBreen, 56, Fort Myers, Florida</span>
+                </p>
+                <p>
+                    &#11088; &#11088; &#11088; &#11088; &#11088;<br />
+                    "I don't look at the book as a survival manual but as way of life that adds value to [the] present
+                    day."<br />
+                    - <span class="text-bold">Vern Moore, 68, Oklahoma</span>
+                </p>
+                <p>
+                    &#11088; &#11088; &#11088; &#11088; &#11088;<br />
+                    "So much useful info. It's a need to have kind of book!"<br />
+                    - <span class="text-bold">Jody Probst, 45, Streetsboro, Ohio</span>
+                </p>
+                <p>
+                    &#11088; &#11088; &#11088; &#11088; &#11088;<br />
+                    "It's the best way to learn how our Founding Fathers lived."<br />
+                    - <span class="text-bold">Kenneth McMillian, 60, Willis, Texas</span>
+                </p>
+                <p>
+                    &#11088; &#11088; &#11088; &#11088; &#11088;<br />
+                    "Very resourceful, whether you're camping, hiking, or going on an adventure, this book brings out
+                    the kid in you."<br />
+                    - <span class="text-bold">Amanda, 33, Texas</span>
+                </p>
+                <p>
+                    &#11088; &#11088; &#11088; &#11088; &#11088;<br />
+                    "Something to pass on to my children and grandchildren."<br />
+                    - <span class="text-bold">Linda, 73, Florida</span>
+                </p>
+                <p>
+                    &#11088; &#11088; &#11088; &#11088; &#11088;<br />
+                    "Love everything in the book."<br />
+                    - <span class="text-bold">Martha Pendergrass, 63, North Carolina</span>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #14-->
+    <div class="row banner banner-gray" data-flag="14 - You’ll Also Get Our 60-Day Moneyback Guarantee!">
+        <p class="banner-headline text-center" style="color: #000">
+            You'll Also Enjoy Our<span class="responsive-br"><br /></span> <span class="text-underline"
+                style="color: var(--red-1-color);">60-day Moneyback</span> Guarantee...
+        </p>
+    </div>
+    <div class="banner-arr banner-arr--gray"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <div class="col-12 col-sm-9 col-md-7 col-lg-5">
+                <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/22.webp"
+                    class="col-12 img-fluid d-block mx-auto" alt="60-day Moneyback Guarantee Badge" />
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-12">
+                <p>That means, if at any point over the next 60 days you're not COMPLETELY 100% thrilled simply send me
+                    an
+                    email and I'll return every cent.</p>
+                <p>No ifs, no buts.</p>
+                <p>It's that easy!</p>
+                <p>That's right! You have TWO FULL MONTHS to test drive ‘The Lost Frontier Handbook’ before you decide.
+                </p>
+                <p>Just don’t get mad if you ignore this offer today and see it at full price tomorrow.</p>
+                <p>So, is it a deal?</p>
+                <p>I hope so!</p>
+            </div>
+
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-12 pt-3">
+                <div class="bundle-buy-set mt-0">
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12 pb-3 mx-auto">
+                        <img class="img-fluid d-block mx-auto"
+                            src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/13.webp"
+                            alt="The Lost Frontier Handbook Bundle">
+                    </div>
+                    <p class="text-center mb-0"><span class="best-deal">BEST DEAL</span></p>
+                    <p class="text-center mb-0"><span class="best-deal--off text-bold">&#62;&#62; 72% off
+                            &#60;&#60;</span></p>
+                    <p class="text-center mb-0"><span class="best-deal--was">WAS $131</span></p>
+                    <img class="col-12 col-sm-12 col-md-8 col-lg-8 img-fluid d-block mx-auto pb-3"
+                        src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/14.webp"
+                        alt="Total Table">
+
+                    <!-- Start of Buy Buttons -->
+                    <div class="row buy-buttons gap-4">
+                        <a href="#" data-info=""
+                            target='_blank' class="col">
+                            <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/17.webp"
+                                class="buy-button-img mx-auto d-block img-fluid" alt="Physical Add To Cart Image">
+                        </a>
+                        <a href="#" data-info=""
+                            target='_blank' class="col">
+                            <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/16.webp"
+                                class="buy-button-img mx-auto d-block img-fluid"
+                                alt="Digital/Physical Add To Cart Image">
+                        </a>
+                        <a href="#" data-info=""
+                            target='_blank' class="col">
+                            <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/15.webp"
+                                class="buy-button-img mx-auto d-block img-fluid" alt="Digital Add To Cart Image">
+                        </a>
+                    </div>
+                    <!-- End of Buy Button -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #15-->
+    <div class="row banner banner-red" data-flag="15 - Right Now, We’re Staring into The Abyss...">
+        <p class="banner-headline text-center not-break">
+            Right Now, We’re Staring into The Abyss...
+        </p>
+    </div>
+    <div class="banner-arr banner-arr--red"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-12">
+                <p>Because unless you act now, our parents and grandparents could be the last generation to practice
+                    basic
+                    things like herbal remedies, building a root cellar, or making pemmican.</p>
+                <p>They laid the world's greatest foundation we're about to forget!</p>
+                <p>That's why we feel it's our generation's duty to preserve these skills and pass them on. Before they
+                    slide into oblivion...</p>
+                <p>But we can't do it alone.</p>
+                <p>Today you can take part in something great. By boosting your self-reliance, helping yourself, loved
+                    ones and even total strangers with this knowledge.</p>
+                <p>Knowledge you can freely share with others once it's yours.</p>
+                <p>Everything you need is in 'The Lost Frontier Handbook'. All you need to do is click the button below
+                    to
+                    access it, fill in your details and pass through our highly secure, military-grade encryption
+                    process.</p>
+                <p>Then browse through the pages. Just like in an old-fashioned bookstore.</p>
+                <p>I hope you make the right choice.</p>
+                <p>God bless,</p>
+                <p>Suzanne Sherman</p>
+            </div>
+
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-12 pt-3">
+                <div class="bundle-buy-set mt-0">
+                    <div class="col-12 col-sm-12 col-md-12 col-lg-12 pb-3 mx-auto">
+                        <img class="img-fluid d-block mx-auto"
+                            src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/13.webp"
+                            alt="The Lost Frontier Handbook Bundle">
+                    </div>
+                    <p class="text-center mb-0"><span class="best-deal">BEST DEAL</span></p>
+                    <p class="text-center mb-0"><span class="best-deal--off text-bold">&#62;&#62; 72% off
+                            &#60;&#60;</span></p>
+                    <p class="text-center mb-0"><span class="best-deal--was">WAS $131</span></p>
+                    <img class="col-12 col-sm-12 col-md-8 col-lg-8 img-fluid d-block mx-auto pb-3"
+                        src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/14.webp"
+                        alt="Total Table">
+
+                    <!-- Start of Buy Buttons -->
+                    <div class="row buy-buttons gap-4">
+                        <a href="#" data-info=""
+                            target='_blank' class="col">
+                            <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/17.webp"
+                                class="buy-button-img mx-auto d-block img-fluid" alt="Physical Add To Cart Image">
+                        </a>
+                        <a href="#" data-info=""
+                            target='_blank' class="col">
+                            <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/16.webp"
+                                class="buy-button-img mx-auto d-block img-fluid"
+                                alt="Digital/Physical Add To Cart Image">
+                        </a>
+                        <a href="#" data-info=""
+                            target='_blank' class="col">
+                            <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/15.webp"
+                                class="buy-button-img mx-auto d-block img-fluid" alt="Digital Add To Cart Image">
+                        </a>
+                    </div>
+                    <!-- End of Buy Button -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #16-->
+    <div class="row banner banner-red" data-flag="16 - Meet The Author">
+        <p class="banner-headline text-center">
+            Meet The Author
+        </p>
+    </div>
+    <div class="banner-arr banner-arr--red"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <div class="col-12 col-sm-8 col-md-6 col-lg-4">
+                <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/23.webp"
+                    class="col-12 img-fluid d-block mx-auto" alt="Suzanne smiling and holding a chicken in her arms" />
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-8">
+                <p>My name is Suzanne Sherman.</p>
+                <p>As you may know, preparedness has become extremely popular in the past few years. With millions of
+                    Americans tuning in to TV shows, going to conventions, watching videos online, and, of course,
+                    reviving
+                    the self-reliant skills used in days gone by to thrive and prosper.</p>
+                <p>Skills that I want you to have.</p>
+            </div>
+
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-12">
+                <p>That way you'll feel much more fulfilled, self-sufficient, happier, and (like me) far more prepared.
+                </p>
+                <p>After all, it can feel extremely overwhelming, trying to locate information that's useful to your
+                    specific circumstances.</p>
+                <p>A problem I met first-hand, a decade ago, when I made my own switch. From the powder keg of LA to the
+                    lush green hills of Utah.</p>
+                <p>But it was hard…</p>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #17-->
+    <div class="row banner banner-red" data-flag="17 - At First Prepping 'Right' Felt Impossible">
+        <p class="banner-headline text-center not-break">
+            At First Prepping "Right" Felt Impossible
+        </p>
+    </div>
+    <div class="banner-arr banner-arr--red"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-start justify-content-center gx-4 gy-3 pb-3">
+            <div class="col-12 col-sm-8 col-md-6 col-lg-4">
+                <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/24.webp"
+                    class="col-12 img-fluid d-block mx-auto" alt="Woman in distress" />
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-8">
+                <p class="text-bold">Everywhere I looked:</p>
+                <ul class="custom-list custom-list--cross">
+                    <li>Experts were talking as if I was a fighting -fit member of the military. Instead of a busy
+                        (average-fitness) working mom.</li>
+                    <li>Essentials, like food, water, and shelter were ditched in exchange for beans, guns, and ammo.
+                        Missing what mattered most.</li>
+                    <li>Over-complex gadgets were forced on me. Like I needed a $15,000 widget I couldn't afford just to
+                        feel safe...</li>
+                    <li>And everyday improvements were ignored. As if I had to live in some billionaire bunker to get
+                        by.</li>
+                    <li>Finally, they were far from beginner friendly. Covering complex topics, I'd never use. Limited
+                        to
+                        specific geographies. Or they assumed I already lived on a homestead.</li>
+                </ul>
+                <p>In short, not ideal...</p>
+                <p>And with a family in tow, I felt trapped.</p>
+                <p>So, what's the secret?</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #18-->
+    <div class="row banner banner-red" data-flag="18 - How Did I Do It ?">
+        <p class="banner-headline text-center not-break">
+            How Did I Do It?
+        </p>
+    </div>
+    <div class="banner-arr banner-arr--red"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <div class="col-12 col-sm-8 col-md-6 col-lg-4">
+                <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/25.webp"
+                    class="col-12 img-fluid d-block mx-auto" alt="A stockpile shelf filled with bottles and jars" />
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-8">
+                <p>By rediscovering the long-lost skills of our forefathers.</p>
+                <p>After all, they didn't have complex supply chains, advanced technology, stacks of cash, or advanced
+                    engineering degrees. But they thrived.</p>
+                <p>So, why not us?</p>
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-12">
+                <p>In a way that:</p>
+                <ul class="custom-list">
+                    <li>Covers what's essential. Things like food, water, and shelter. Not some fantasy zombie
+                        apocalypse.</li>
+                    <li>Without a special-forces level of fitness.</li>
+                    <li>No overpriced, or over-engineered, widgets needed.</li>
+                    <li>Quickly, even with a full-time job.</li>
+                    <li>And is, of course, done in a way that's beginner friendly. (Yet is still useful for preparedness
+                        veterans).</li>
+                    <li>With zero geographical limits.</li>
+                </ul>
+                <p>Giving you...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #19-->
+    <div class="row banner banner-red" data-flag="19 - A Simple, Proven-to-work Way to Prepare for A Crisis ">
+        <p class="banner-headline text-center not-break">
+            A Simple, Proven-to-work Way to<span class="responsive-br"><br /></span>
+            Prepare for A Crisis
+        </p>
+    </div>
+    <div class="banner-arr banner-arr--red"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <div class="col-12 col-sm-8 col-md-6 col-lg-4">
+                <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/26.webp"
+                    class="col-12 img-fluid d-block mx-auto"
+                    alt="Suzanne sitting in an armchair holding a chicken and reading The Lost Frontier Handbook" />
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-8">
+                <p>Now, I feel MUCH more self-reliant...</p>
+                <p>Because now I know that if the "big one" hits I'm better placed than 99% of people who lack this
+                    valuable know-how.</p>
+                <p>Thanks to the priceless lessons, tried-and-tested through <span class="test-bold">blood</span>, <span
+                        class="test-bold">sweat</span> and <span class="test-bold">tears</span>, of our genius
+                    forefathers.</p>
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-12">
+                <p>Lessons I've distilled into a comprehensive, easy-to follow guide called:</p>
+                <p class="text-bold">'The Lost Frontier Handbook'.</p>
+                <p>That way, those who have it won't have to struggle like I did.</p>
+                <p>Because I can honestly say if I'd had this book 20 years ago, I would have saved me a lot of pain.
+                </p>
+                <p>It might have cut years from my journey and certainly saved me a lot of cash.</p>
+                <p>That's because the tips, shortcuts, and techniques locked inside are based on what works for everyday
+                    people and not some millionaire's daydream, or the whim of some hippy hermit.</p>
+                <p>I mean it.</p>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #20-->
+    <div class="row banner banner-red" data-flag="20 - If I Can Do It So, Can You  ">
+        <p class="banner-headline text-center not-break">
+            If I Can Do It So, Can You
+        </p>
+    </div>
+    <div class="banner-arr banner-arr--red"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <div class="col-12 col-sm-8 col-md-6 col-lg-4">
+                <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/27.webp"
+                    class="col-12 img-fluid d-block mx-auto"
+                    alt="Suzanne standing in front of a campfire and giving a thumbs up" />
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-8">
+                <p>I started from nothing...</p>
+                <p>Leaving my legal practice for a better life.</p>
+                <p>And I don't regret a thing.</p>
+                <p>The Lost Frontier Handbook is a comprehensive collection of skills and techniques designed to help
+                    you
+                    and your family live a life of self-reliance. Where you'll uncover secrets, like how to grow your
+                    own
+                    food and preserve it like the pioneers did; make household cleaning products from scratch; or garden
+                    and
+                    raise enough food to feed a family; and use every part of an animal. Not just the meat.</p>
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-12">
+                <p>And many more skills too numerous to count.</p>
+                <p>Even my kids loved it!</p>
+                <p>And I hope you do too.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #21-->
+    <div class="row banner banner-gray" data-flag="21 - The Lost Frontier Handbook">
+        <h2 class="banner-headline headline-2 text-center not-break"
+            style="color: var(--red-1-color); font-family: 'Merriweather', serif;">
+            The Lost Frontier Handbook
+        </h2>
+    </div>
+    <div class="banner-arr banner-arr--gray"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <div class="col-12 col-sm-8 col-md-6 col-lg-4">
+                <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/1.webp"
+                    class="col-12 img-fluid d-block mx-auto" alt="The Lost Frontier Handbook" />
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-8">
+                <p>Inside:</p>
+                <ul class="custom-list">
+                    <li>How to preserve food the old-fashioned way. By canning, salting , dehydrating , pickling, or
+                        smoking it, and more.</li>
+                    <li>How to filter water using just what's in your yard.</li>
+                    <li>Where free land can be had in the US.</li>
+                    <li>75 items that'll soon outvalue gold in a disaster.</li>
+                    <li>The best long-lasting "forever foods". Including a Viking staple with a 3-year shelf life, how
+                        to
+                        make pocket-portable soup, and the Native American "sweet meat" that can last for 100 years
+                        unspoiled.</li>
+                    <li>And more...</li>
+                </ul>
+            </div>
+
+            <div class="col-12 col-sm-12 col-md-12 pt-3">
+                <a class="purchase" href="#" data-info=""
+                    target='_blank'>
+                    Purchase Your Book Now
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Banner Set #22-->
+    <div class="row banner banner-gray" data-flag="22 - More About Suzanne ">
+        <h2 class="banner-headline text-center not-break" style="color: #000;">
+            More About Suzanne
+        </h2>
+    </div>
+    <div class="banner-arr banner-arr--gray"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3">
+            <div class="col-12 col-sm-8 col-md-6 col-lg-5">
+                <img src="https://www.lostfrontierhandbook.com/vsl/img/presentation_fb_v15/28.webp"
+                    class="col-12 img-fluid d-block mx-auto"
+                    alt="Suzanne smiling and showing the cover of The Lost Frontier Handbook" />
+            </div>
+        </div>
+    </div>
+
+    <div class="row tsl-section align-items-center justify-content-center more-about-container gap-3">
+        <div class="col-12 col-sm-12 col-md-12 col-lg-4 more-about-box">
+            <h2>Educator</h2>
+            <p>A fan of preparedness ever since she quit her legal work and moved to the "badlands" of Utah,
+                Suzanne's no rooky when it comes to off grid life. With many bumps along the way. Including
+                several which so-called "experts" completely missed. Much of which she covers in her ‘Red Hot
+                Chilly Prepper’ Podcast. </p>
+        </div>
+        <div class="col-12 col-sm-12 col-md-12 col-lg-4 more-about-box">
+            <h2>Radio Personality</h2>
+            <p>A political animal, Suzanne isn't shy with her thoughts. Many of which she freely shares on her
+                popular radio show, The Wasatch Report. So why not join the thousands who already follow her?
+                Featuring everything from current events, exclusive guest star interviews, special reports, and
+                a lot more.</p>
+        </div>
+        <div class="col-12 col-sm-12 col-md-12 col-lg-4 more-about-box">
+            <h2>Writer/Speaker</h2>
+            <p>An accomplished author, blogger, and presenter Suzanne has an insightful voice and prolific work
+                ethic that’s sure to enhance any platform. Having featured on such well -known sites. Such as
+                Survivopedia, Askaprepper, The Crusade Channel, PolitiPrep, and at speaking events such as
+                PrepperCon. So, why not get in touch? Whether it's for a blog post or a full-blown novel.</p>
+        </div>
+    </div>
+
+    <!-- Banner Set #23-->
+    <div class="row banner banner-gray" data-flag="23 - Final Thought">
+        <h2 class="banner-headline text-center not-break" style="color: #000;">
+            Final Thought
+        </h2>
+    </div>
+    <div class="banner-arr banner-arr--gray"></div>
+    <!-- End of Banner Set -->
+
+    <div class="container-xl mt-4">
+        <div class="row tsl-section align-items-center justify-content-center gx-4 gy-3 pb-3 flex-row-reverse">
+            <div class="col-12 col-sm-12 col-md-12 col-lg-6">
+                <div class="ratio ratio-16x9">
+                    <iframe class="tlfh_homepage_video" data-flag="tlfh_homepage_video"
+                        src="https://player.vimeo.com/video/458915264" title="TLFH Homepage Video"
+                        data-ready="true"></iframe>
+                </div>
+            </div>
+            <div class="tsl-paragraphs col-12 col-sm-12 col-md-12 col-lg-6">
+                <p>Radio personality, author and educator, Suzanne is always willing to lend a hand and
+                    share her thoughts. Whether it's on politics, preparedness, or something else
+                    entirely...
+                    To collaborate with her, or to schedule an appearance,<br />
+                    <a href="#">
+                        click
+                        here to get in touch</a>! << </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-xl mt-4">
+        <!-- Start of Accordion -->
+        <div class="accordion-box">
+            <div class="accordion" id="accordionExample">
+                <div class="accordion-item">
+                    <div class="accordion-header" id="headingOne">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            References
+                        </button>
+                    </div>
+                    <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+                        data-bs-parent="#accordionExample">
+                        <div class="accordion-body ref-text">
+                                                    </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End of Accordion -->
+    </div>
+
+    <div class=" reddish">
+        <div class="container">
+            <div class="col-xs-12 col-md-10 col-centered text-center testimonials">
+                <a target="_blank" href="#"
+                    onclick="gtag('event', 'click', {'event_category': 'Footer-Btns', 'event_label': 'Privacy Button'});"
+                    class="menuitem" title="Privacy Policy">Privacy Policy</a>
+                <a target="_blank" href="#"
+                    onclick="gtag('event', 'click', {'event_category': 'Footer-Btns', 'event_label': 'Privacy Button'});"
+                    class="menuitem" title="Returns and Refunds">Refunds Policy</a>
+                <a target="_blank" href="#"
+                    onclick="gtag('event', 'click', {'event_category': 'Footer-Btns', 'event_label': 'Terms Button'});"
+                    class="menuitem" title="Terms And Conditions">Terms And Conditions</a>
+                <a href="#" target="_blank" onclick="StopExit=true;" class="menuitem"
+                    title="Send a request through the CCPA form, it will open in a new window">Do Not Sell My Info</a>
+                <a target="_blank" href="#"
+                    onclick="gtag('event', 'click', {'event_category': 'Footer-Btns', 'event_label': 'Affiliates Button'});"
+                    class="menuitem" title="Terms And Conditions">Affiliates</a>
+                <a target="_blank" href="#" class="menuitem dsk"
+                    onclick="gtag('event', 'click', {'event_category': 'Footer-Btns', 'event_label': 'Contact Button'});"
+                    title="Contact Us">Contact <span class="nodispm">Us</a>
+            </div>
+        </div>
+    </div>
+    <div class=" reddish-2">
+        <div class="container">
+            <div class="col-xs-12 col-md-2 col-centered">
+                <a href="#" target="_new"
+                    onclick="gtag('event', 'click', {'event_category': 'Social Button', 'event_label': 'Footer Facebook Page'});">
+                    <img src="https://www.lostfrontierhandbook.com/../statics/images/facebook_white.png" class="img-responsive center-block"
+                        alt="Survival Sanctuary Facebook Page">
+                </a>
+            </div>
+            <div class="col-sm-12 col-md-12 text-center cb-note">
+                <hr>
+                <p>Copyright &copy lostfrontierhandbook.com. All Rights Reserved</p>
+            </div>
+        </div>
+        <div class="container">
+            <div class="col-centered col-md-9 text-center cb-note">
+                <p>This site is NOT a part of the Facebook website or Facebook Inc. Additionally, this site is NOT
+                    endorsed by Facebook in any way.</p>
+                <p>ClickBank is the retailer of products on this site. CLICKBANK&reg; is a registered trademark
+                    of Click Sales Inc., a Delaware corporation located at 1444 S. Entertainment Ave., Suite
+                    410 Boise, ID 83709, USA and used by permission. ClickBank's role as retailer does not
+                    constitute an endorsement, approval or review of these products or any claim, statement or
+                    opinion used in promotion of these products.
+                </p>
+                <p>The thoughts and opinions expressed here are those of the seller(s) alone and do not necessarily
+                    reflect the views of Click Sales, Inc.,
+                    its parents, subsidiaries or affiliates. The products, information, and other content provided by
+                    this seller are provided for
+                    informational purposes only. In the event of any problem with products that customers purchase
+                    through this seller, customers agree that
+                    their sole remedy is from the seller, if any, in accordance with any seller warranties and/or seller
+                    refund policy.
+                </p>
+            </div>
+        </div>
+    </div>
+
+
+    </div>
+
+    <script>
+    vim.player.addCuePoint(1955, {
+        customKey: 'viewcontent'
+    }).then(function(id) {
+        // The cue point is added
+        console.log("content view event" + id);
+    }).catch(function(error) {
+        switch (error.name) {
+            case 'UnsupportedError':
+                // Cue points aren't supported by the current player or browser
+                break;
+            case 'RangeError':
+                // The time is less than 0 or greater than the video's duration
+                break;
+            default:
+                // Some other error occurred
+                break;
+        }
+    });
+    vim.player.on('cuepoint', function(data) {
+        // console.log(data);
+        if (data.data.customKey == 'viewcontent') {
+            fbq('track', 'ViewContent');
+        }
+    });
+    </script>
+
+    <!-- Script -->
+    <script src="https://player.vimeo.com/api/player.js"></script>
+    <script>
+    /**
+     * Logs/Sends an event to Google Analytics and tot the console (optional, comment otherwise)
+     * @param {string} eventName - The name of the event
+     * @param {string} eventCategory - The category of the event
+     * @param {string} eventLabel - The label for the event
+     * @param
+     */
+    function logEvent(eventName, eventCategory, eventLabel) {
+        gtag('event', eventName, {
+            'event_category': eventCategory,
+            'event_label': eventLabel
+        });
+        console.log(`gtag: Event Name = ${eventName}, Event Category = ${eventCategory}, Event Label = ${eventLabel}`);
+    }
+
+    /**
+     * Sets up Vimeo video tracking for play events, time updates, and viewport visibility.
+     * @param {HTMLElement} iframe - The Vimeo iframe element.
+     */
+    function setupVimeoTracking(iframe) {
+        const eventCategoryOptions = ['diy_video', 'tlfh_homepage_video', 'video_testimonial'];
+
+        let eventCategory = null;
+        for (const option of eventCategoryOptions) {
+            if (iframe.classList.contains(option)) {
+                eventCategory = option;
+                break;
+            }
+        }
+
+        //if (!eventCategory) return; // exit function setupVimeoTracking() -> as a measure if there's no other classes
+
+        const videoTitle = iframe.getAttribute('title');
+        const player = new Vimeo.Player(iframe);
+
+        let intervalsTracked = [];
+        let playedOnce = false;
+
+        player.on('play', function() {
+            if (!playedOnce) {
+                playedOnce = true;
+                logEvent('video_played', eventCategory, videoTitle);
+            }
+        });
+
+        player.on('timeupdate', function(data) {
+            let time = data.seconds;
+            let interval = Math.floor(time / 30) * 30;
+
+            if (!intervalsTracked.includes(interval) && interval > 0) {
+                intervalsTracked.push(interval);
+                logEvent(`second_${interval}`, eventCategory, videoTitle);
+            }
+        });
+
+        const iframeHit_EventName = iframe.getAttribute('data-flag') + '_hit';
+        const iframeLeave_EventName = iframe.getAttribute('data-flag') + '_leave';
+
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: [0, 0.1, 0.9, 1]
+        };
+
+        let hasHit = false;
+        let hasLeft = true;
+
+        const observerCallback = (entries) => {
+            entries.forEach(entry => {
+                if (!hasHit && entry.isIntersecting && entry.intersectionRatio >= 0.9 && eventCategory !==
+                    'video_testimonial') {
+                    hasHit = true;
+                    logEvent(iframeHit_EventName, eventCategory, videoTitle);
+                }
+                // This is for leaving the banner viewport (commented for now, saved for later)
+                // else if (hasHit && !hasLeft && !entry.isIntersecting && entry.intersectionRatio <= 0.1 && eventCategory !== 'video_testimonial') {
+                //     hasLeft = true;
+                //     logEvent(iframeLeave_EventName, eventCategory, videoTitle)
+                // }
+            });
+        };
+
+        new IntersectionObserver(observerCallback, observerOptions).observe(iframe);
+    }
+
+    /**
+     * Sets up tracking for banner visibility in the viewport.
+     * @param {HTMLElement} div - The banner div element.
+     */
+    function setupBannerTracking(div) {
+        const eventCategory = 'banner_viewport';
+        const eventLabel = div.getAttribute('data-flag') || 'Banner In Viewport';
+
+        const handleIntersection = (entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    logEvent('banner_event', eventCategory, eventLabel);
+                    observer.unobserve(entry.target);
+                }
+            });
+        };
+
+        const options = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        new IntersectionObserver(handleIntersection, options).observe(div);
+    }
+
+    /**
+     * Sets up tracking for when a headline leaves the viewport.
+     * @param {HTMLElement} headline - The headline element.
+     */
+    function setupHeadlineTracking(headline) {
+        const eventCategory = 'headline_viewport';
+        const eventLabel = headline.getAttribute('data-flag') || 'Headline Left Viewport';
+
+        let wasInView = false;
+
+        const handleIntersection = (entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    wasInView = true;
+                }
+
+                if (wasInView && !entry.isIntersecting) {
+                    logEvent('headline_leave', eventCategory, eventLabel);
+                    observer.unobserve(entry.target);
+                }
+            });
+        };
+
+        const options = {
+            root: null,
+            rootMargin: '0px',
+            threshold: [0, 0.1]
+        };
+
+        new IntersectionObserver(handleIntersection, options).observe(headline);
+    }
+
+    // Initialize tracking on page load.
+    document.addEventListener("DOMContentLoaded", function() {
+        document.querySelectorAll('iframe.diy_videos[src^="https://player.vimeo.com/video/"]').forEach(
+            setupVimeoTracking);
+        document.querySelectorAll('iframe.tlfh_homepage_video[src^="https://player.vimeo.com/video/"]').forEach(
+            setupVimeoTracking);
+        document.querySelectorAll('iframe.video_testimonial[src^="https://player.vimeo.com/video/"]').forEach(
+            setupVimeoTracking);
+        document.querySelectorAll('div.banner').forEach(setupBannerTracking);
+
+        const headline = document.querySelector('#top-headline');
+        if (headline) {
+            setupHeadlineTracking(headline);
+        }
+    });
+    </script>
+</body>
+
+</html>
